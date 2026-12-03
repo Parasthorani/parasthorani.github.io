@@ -13,3 +13,4 @@ Personal digital hub and project showcase built with semantic HTML5, modern CSS3
 ## Contact
 - **Email:** parasthorani1@gmail.com
 - **GitHub:** [@Parasthorani](https://github.com/Parasthorani)
+- - **LinkedIn:** [linkedin.com/in/parasthorani](https://www.linkedin.com/in/parasthorani/)
