@@ -11,5 +11,5 @@ Personal digital hub and project showcase built with semantic HTML5, modern CSS3
 - **K-Electric Bill Generator** — Low-level progressive electricity slab calculator (`8086 Assembly`)
 
 ## Contact
-- **Email:** Parasthorani78@gmail.com
+- **Email:** parasthorani1@gmail.com
 - **GitHub:** [@Parasthorani](https://github.com/Parasthorani)
